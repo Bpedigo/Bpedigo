@@ -12,6 +12,7 @@ PowerShell helpers, browser extensions, and AI-powered apps.
 - [JSONpathfinder](https://bpedigo.github.io/JSONpathfinder/): see the path to any value in an API response
 - [ReportLink](https://bpedigo.github.io/ReportLink/): data reports with interactive charts
 - [Simon Says](https://bpedigo.github.io/Simon-Says/): the classic memory game
-
+- [Minute Meter](https://bpedigo.github.io/Minute-meter-app/): run several timers at once
+  
 ### Languages I've built with
 PowerShell · Python · JavaScript · Java · C++ · Ruby · HTML/CSS
