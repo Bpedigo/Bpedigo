@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Brian 👋
 
-<!--
-**Bpedigo/Bpedigo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like building small tools that make everyday work faster: launchers,
+PowerShell helpers, browser extensions, and AI-powered apps.
 
-Here are some ideas to get you started:
+### What I'm building now
+- **[Lens](https://github.com/Bpedigo/Lens)**: a desktop app that uses OpenAI to analyze text from several angles
+- **[Web-CLI](https://github.com/Bpedigo/Web-CLI)**: a terminal inside Chrome for reading, summarizing, and inspecting web pages
+- **[PowerShell-Profile-ToolBox](https://github.com/Bpedigo/PowerShell-Profile-ToolBox)**: the functions I use every day in my own shell
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Try these in your browser
+- [JSONpathfinder](https://bpedigo.github.io/JSONpathfinder/): see the path to any value in an API response
+- [ReportLink](https://bpedigo.github.io/ReportLink/): data reports with interactive charts
+- [Simon Says](https://bpedigo.github.io/Simon-Says/): the classic memory game
+
+### Languages I've built with
+PowerShell · Python · JavaScript · Java · C++ · Ruby · HTML/CSS
